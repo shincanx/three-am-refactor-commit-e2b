@@ -1,0 +1,5 @@
+Bounty: The 3 A.M. Refactor Commit Message, in One Line (make.fun).
+Slug: u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15
+Write one commit-message line, at most 160 characters, about an AI agent's unasked 3 a.m. refactor.
+Tone: cheerful, confident, and slightly alarming; avoid stale cliches.
+main.py writes the line to entry.txt inside $MAKEFUN_OUTPUT_DIR.
